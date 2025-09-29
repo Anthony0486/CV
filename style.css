@@ -1,0 +1,1079 @@
+.cv-5,
+.cv-5 * {
+  box-sizing: border-box;
+}
+.cv-5 {
+  background: #ffffff;
+  height: 842px;
+  position: relative;
+  overflow: hidden;
+}
+.background {
+  background: #ffffff;
+  width: 595.35px;
+  height: 842px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: hidden;
+}
+.container {
+  width: 595.35px;
+  height: 842px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: hidden;
+}
+.container2 {
+  background: #ffffff;
+  border-radius: 100px;
+  width: 132.58px;
+  height: 132.58px;
+  position: absolute;
+  left: 32.41px;
+  top: 79.66px;
+}
+.mask-group {
+  border-radius: 10px;
+  width: 132.59px;
+  height: 132.59px;
+  position: absolute;
+  left: 4.54px;
+  top: 0.34px;
+  overflow: visible;
+}
+.container3 {
+  width: 14.99px;
+  height: 15px;
+  position: absolute;
+  left: 17px;
+  top: 265px;
+}
+.width-128 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: hidden;
+  object-fit: cover;
+}
+.container4 {
+  width: 245.95px;
+  height: 997.76px;
+  position: absolute;
+  left: -22px;
+  top: -271px;
+}
+.mask-group2 {
+  width: 245.96px;
+  height: 997.76px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.mask-group3 {
+  width: 245.96px;
+  height: 997.76px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.mask-group4 {
+  width: 245.96px;
+  height: 997.76px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.mask-group5 {
+  width: 245.96px;
+  height: 997.76px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container5 {
+  width: 26px;
+  height: 9px;
+  position: absolute;
+  left: 47px;
+  top: 346px;
+}
+.container6 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 28px;
+  top: 739.71px;
+}
+.mask-group6 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container7 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 28.22px;
+  top: 762.21px;
+}
+.mask-group7 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container8 {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  left: 24.95px;
+  top: 259.01px;
+}
+.container9 {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  left: 24.95px;
+  top: 288.01px;
+}
+.width-1282 {
+  width: 99.95%;
+  height: 99.95%;
+  position: absolute;
+  right: 0.05%;
+  left: 0%;
+  bottom: 0.05%;
+  top: 0%;
+  overflow: hidden;
+  object-fit: cover;
+}
+.container10 {
+  width: 13.12px;
+  height: 15px;
+  position: absolute;
+  left: 24.95px;
+  top: 316.01px;
+}
+.width-112 {
+  width: 100%;
+  height: 99.95%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0.05%;
+  top: 0%;
+  overflow: hidden;
+  object-fit: cover;
+}
+.icone-github-verte-1 {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  left: 24px;
+  top: 340px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.container11 {
+  width: 14.99px;
+  height: 15px;
+  position: absolute;
+  left: 25.05px;
+  top: 230px;
+}
+.linkedin-com-in-anthony-pruniere {
+  height: auto;
+  position: absolute;
+  left: calc(50% - 250px);
+  top: 319.3px;
+  overflow: visible;
+}
+.container12 {
+  width: 41px;
+  height: 16px;
+  position: absolute;
+  left: 47px;
+  top: 338px;
+}
+.github-com-anthony-0486 {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.790184020996094px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 20.5px);
+  top: 4px;
+  width: 111px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container13 {
+  width: 25px;
+  height: 10px;
+  position: absolute;
+  left: 46px;
+  top: 291px;
+}
+.permis-b {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.790184020996094px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 12.5px);
+  top: 0px;
+  width: 38px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container14 {
+  width: 38px;
+  height: 10px;
+  position: absolute;
+  left: 46px;
+  top: 264px;
+}
+._0675594672 {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.227611541748047px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 25px);
+  top: 0px;
+  width: 65px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container15 {
+  width: 117px;
+  height: 10px;
+  position: absolute;
+  left: 46px;
+  top: 234px;
+}
+.anthony-pruniere-wanadoo-fr {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.579219818115234px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 61.29px);
+  top: -0.36px;
+  width: 134px;
+  height: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container16 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 28.22px;
+  top: 783.3px;
+}
+.mask-group8 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container17 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 28.94px;
+  top: 804.3px;
+}
+.mask-group9 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container18 {
+  width: 134.08px;
+  height: 75.17px;
+  position: absolute;
+  left: 12.12px;
+  top: 653.05px;
+}
+.centres-d-int-r-t {
+  color: #8eab9b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.829976081848145px;
+  line-height: 37.34px;
+  font-weight: 400;
+  position: absolute;
+  left: -1.12px;
+  top: 44.95px;
+  width: 109.75px;
+  height: 16.67px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container19 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 27.74px;
+  top: 413.12px;
+}
+.mask-group10 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container20 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 27.74px;
+  top: 434.12px;
+}
+.mask-group11 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container21 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 27.51px;
+  top: 455.13px;
+}
+.mask-group12 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container22 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 27.51px;
+  top: 476.13px;
+}
+.mask-group13 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container23 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 28.38px;
+  top: 545.49px;
+}
+.mask-group14 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container24 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 28.38px;
+  top: 567.26px;
+}
+.mask-group15 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container25 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 28.38px;
+  top: 588.26px;
+}
+.mask-group16 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container26 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 27.51px;
+  top: 664.12px;
+}
+.mask-group17 {
+  width: 7.5px;
+  height: 7.5px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.container27 {
+  width: 128.31px;
+  height: 17.68px;
+  position: absolute;
+  left: 38.75px;
+  top: 25.37px;
+}
+.anthony-pruniere {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.181495666503906px;
+  line-height: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 0.66px;
+  width: 116.07px;
+  height: 16.5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container28 {
+  width: 126.24px;
+  height: 14.1px;
+  position: absolute;
+  left: 39px;
+  top: 52px;
+}
+.d-veloppeur-web {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  line-height: 16.5px;
+  font-weight: 700;
+  position: absolute;
+  left: -27.79px;
+  top: -0.06px;
+  width: 181px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container29 {
+  width: 113.26px;
+  height: 17.65px;
+  position: absolute;
+  left: 14.48px;
+  top: 508px;
+}
+.soft-skills {
+  color: #8eab9b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.947091102600098px;
+  line-height: 21px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 0.58px;
+  width: 63.5px;
+  height: 16.5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container30 {
+  width: 220.44px;
+  height: 21.23px;
+  position: absolute;
+  left: 275.95px;
+  top: 82px;
+}
+.comp-tences {
+  color: #8eab9b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  line-height: 27px;
+  font-weight: 400;
+  position: absolute;
+  left: 51px;
+  top: 12px;
+  width: 118px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container31 {
+  width: 60.65px;
+  height: 73.44px;
+  position: absolute;
+  left: 46.84px;
+  top: 739px;
+}
+.informatique-technologies-cuisine-jeux-video {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.50889778137207px;
+  line-height: 21px;
+  font-weight: 600;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 70px;
+  height: 73px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container32 {
+  width: 87.87px;
+  height: 10.43px;
+  position: absolute;
+  left: 47px;
+  top: 543.96px;
+}
+.relationnel-client {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.50889778137207px;
+  line-height: 21px;
+  font-weight: 600;
+  position: absolute;
+  left: 0px;
+  top: -0.04px;
+  width: 77.69px;
+  height: 10.5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container33 {
+  width: 78.25px;
+  height: 10.43px;
+  position: absolute;
+  left: 46px;
+  top: 565.96px;
+}
+.travail-en-quipe {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.930827140808105px;
+  line-height: 21px;
+  font-weight: 600;
+  position: absolute;
+  left: 0.43px;
+  top: 0.38px;
+  width: 89px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.line-7 {
+  background: #8fab9c;
+  margin-top: -1.5px;
+  border-style: solid;
+  border-color: #fbfbfb;
+  border-width: 1.5px 0 0 0;
+  width: 369px;
+  height: 0px;
+  position: absolute;
+  left: 218.95px;
+  top: 436px;
+}
+.line-8 {
+  background: #8fab9c;
+  margin-top: -1.5px;
+  border-style: solid;
+  border-color: #fbfbfb;
+  border-width: 1.5px 0 0 0;
+  width: 369px;
+  height: 0px;
+  position: absolute;
+  left: 215.95px;
+  top: 112px;
+}
+.container34 {
+  width: 71.43px;
+  height: 18px;
+  position: absolute;
+  left: 14.9px;
+  top: 378px;
+}
+.hard-skills {
+  color: #8eab9b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.181495666503906px;
+  line-height: 21px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 0.75px;
+  width: 69.33px;
+  height: 16.5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container35 {
+  width: 57.56px;
+  height: 17.65px;
+  position: absolute;
+  left: 14.48px;
+  top: 621px;
+}
+.langues {
+  color: #8eab9b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.298698425292969px;
+  line-height: 21px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 0.58px;
+  width: 57.71px;
+  height: 16.5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container36 {
+  width: 43.03px;
+  height: 10.43px;
+  position: absolute;
+  left: 47px;
+  top: 663.02px;
+}
+.anglais-a-2 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.579219818115234px;
+  line-height: 21px;
+  font-weight: 600;
+  position: absolute;
+  left: 0.16px;
+  top: 0.15px;
+  width: 78px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.container37 {
+  width: 47px;
+  height: 10px;
+  position: absolute;
+  left: 47px;
+  top: 412px;
+}
+.html-css-js-bootstrap-vue-js {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.790184020996094px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 27.5px);
+  top: 0px;
+  width: 148px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container38 {
+  width: 42px;
+  height: 10px;
+  position: absolute;
+  left: 47px;
+  top: 433px;
+}
+.php-sql {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.649540901184082px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 21px);
+  top: 1px;
+  width: 39px;
+  height: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container39 {
+  width: 68.55px;
+  height: 10.2px;
+  position: absolute;
+  left: 47px;
+  top: 586.96px;
+}
+.gestion-de-projet {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.438576698303223px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: -0.29px;
+  width: 86px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container40 {
+  width: 42px;
+  height: 9px;
+  position: absolute;
+  left: 47px;
+  top: 475px;
+}
+.sketchup-pcon-planner-office {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.50889778137207px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 22px);
+  top: 0px;
+  width: 127px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container41 {
+  width: 110px;
+  height: 10px;
+  position: absolute;
+  left: 47px;
+  top: 454px;
+}
+.figma-git-star-uml {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 8.649540901184082px;
+  line-height: 12px;
+  font-weight: 600;
+  position: absolute;
+  left: calc(50% - 56px);
+  top: 0px;
+  width: 84px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.line-4 {
+  margin-top: -1.5px;
+  border-style: solid;
+  border-color: #e2e6e6;
+  border-width: 1.5px 0 0 0;
+  width: 172px;
+  height: 0px;
+  position: absolute;
+  left: 11px;
+  top: 402px;
+}
+.line-5 {
+  margin-top: -1.5px;
+  border-style: solid;
+  border-color: #e2e6e6;
+  border-width: 1.5px 0 0 0;
+  width: 172px;
+  height: 0px;
+  position: absolute;
+  left: 11px;
+  top: 532.96px;
+}
+.line-6 {
+  margin-top: -1.5px;
+  border-style: solid;
+  border-color: #e2e6e6;
+  border-width: 1.5px 0 0 0;
+  width: 172px;
+  height: 0px;
+  position: absolute;
+  left: 11px;
+  top: 643.02px;
+}
+.container42 {
+  width: 111px;
+  height: 12px;
+  position: absolute;
+  left: 471.95px;
+  top: 534px;
+}
+.d-velopper-la-partie-front-end-d-une-application-web-en-int-grant-les-recommandations-de-s-curit-installer-et-configurer-son-environnement-de-travail-en-fonction-du-projet-web-ou-web-mobile-maquetter-des-interfaces-utilisateur-web-ou-web-mobile-r-aliser-des-interfaces-utilisateur-statiques-web-ou-web-mobile-d-velopper-la-partie-dynamique-des-interfaces-utilisateur-web-ou-web-mobile-d-velopper-la-partie-back-end-d-une-application-web-en-int-grant-les-recommandations-de-s-curit-mettre-en-place-une-base-de-donn-es-relationnelle-d-velopper-des-composants-d-acc-s-aux-donn-es-sql-et-no-sql-d-velopper-des-composants-m-tier-c-t-serveur-documenter-le-d-ploiement-d-une-application-dynamique-web-ou-web-mobile-g-rer-un-projet-technique-r-pondre-un-cahier-des-charges-labor-par-un-client-ou-un-chef-de-projet-respecter-les-contraintes-graphiques-charte-graphique-suivre-la-l-gislation-accessibilit-rgpd {
+  color: #000000;
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 9px;
+  line-height: 13.5px;
+  font-weight: 400;
+  position: absolute;
+  left: 224.95px;
+  top: 106px;
+  width: 358px;
+  height: 322px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.d-velopper-la-partie-front-end-d-une-application-web-en-int-grant-les-recommandations-de-s-curit-installer-et-configurer-son-environnement-de-travail-en-fonction-du-projet-web-ou-web-mobile-maquetter-des-interfaces-utilisateur-web-ou-web-mobile-r-aliser-des-interfaces-utilisateur-statiques-web-ou-web-mobile-d-velopper-la-partie-dynamique-des-interfaces-utilisateur-web-ou-web-mobile-d-velopper-la-partie-back-end-d-une-application-web-en-int-grant-les-recommandations-de-s-curit-mettre-en-place-une-base-de-donn-es-relationnelle-d-velopper-des-composants-d-acc-s-aux-donn-es-sql-et-no-sql-d-velopper-des-composants-m-tier-c-t-serveur-documenter-le-d-ploiement-d-une-application-dynamique-web-ou-web-mobile-g-rer-un-projet-technique-r-pondre-un-cahier-des-charges-labor-par-un-client-ou-un-chef-de-projet-respecter-les-contraintes-graphiques-charte-graphique-suivre-la-l-gislation-accessibilit-rgpd-span {
+  font-family: "Inter-SemiBold", sans-serif;
+  font-weight: 600;
+}
+.d-velopper-la-partie-front-end-d-une-application-web-en-int-grant-les-recommandations-de-s-curit-installer-et-configurer-son-environnement-de-travail-en-fonction-du-projet-web-ou-web-mobile-maquetter-des-interfaces-utilisateur-web-ou-web-mobile-r-aliser-des-interfaces-utilisateur-statiques-web-ou-web-mobile-d-velopper-la-partie-dynamique-des-interfaces-utilisateur-web-ou-web-mobile-d-velopper-la-partie-back-end-d-une-application-web-en-int-grant-les-recommandations-de-s-curit-mettre-en-place-une-base-de-donn-es-relationnelle-d-velopper-des-composants-d-acc-s-aux-donn-es-sql-et-no-sql-d-velopper-des-composants-m-tier-c-t-serveur-documenter-le-d-ploiement-d-une-application-dynamique-web-ou-web-mobile-g-rer-un-projet-technique-r-pondre-un-cahier-des-charges-labor-par-un-client-ou-un-chef-de-projet-respecter-les-contraintes-graphiques-charte-graphique-suivre-la-l-gislation-accessibilit-rgpd-span2 {
+  font-family: "Inter-Light", sans-serif;
+  font-weight: 300;
+}
+.container43 {
+  width: 117.75px;
+  height: 11.74px;
+  position: absolute;
+  left: 474.95px;
+  top: 488px;
+}
+.tp-d-veloppeur-web-web-mobile-bac-2-en-cours-adrar-p-le-num-rique-lab-ge-31-juin-2025-f-vrier-2026-cqp-bureau-d-tudes-grande-cuisine-gc-solutions-lyon-69-2022-cqp-vendeur-conseil-chr-gc-solutions-nanterre-92-2017-cqp-agent-en-restauration-collective-afpa-stains-93-2007-baccalaur-at-stt-g-lyc-e-jacques-brel-la-courneuve-93-2005 {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 9px;
+  line-height: 13.5px;
+  font-weight: 400;
+  position: absolute;
+  left: 224.95px;
+  top: 732px;
+  width: 358px;
+  height: 95px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+.tp-d-veloppeur-web-web-mobile-bac-2-en-cours-adrar-p-le-num-rique-lab-ge-31-juin-2025-f-vrier-2026-cqp-bureau-d-tudes-grande-cuisine-gc-solutions-lyon-69-2022-cqp-vendeur-conseil-chr-gc-solutions-nanterre-92-2017-cqp-agent-en-restauration-collective-afpa-stains-93-2007-baccalaur-at-stt-g-lyc-e-jacques-brel-la-courneuve-93-2005-span {
+  color: #000000;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-weight: 600;
+}
+.tp-d-veloppeur-web-web-mobile-bac-2-en-cours-adrar-p-le-num-rique-lab-ge-31-juin-2025-f-vrier-2026-cqp-bureau-d-tudes-grande-cuisine-gc-solutions-lyon-69-2022-cqp-vendeur-conseil-chr-gc-solutions-nanterre-92-2017-cqp-agent-en-restauration-collective-afpa-stains-93-2007-baccalaur-at-stt-g-lyc-e-jacques-brel-la-courneuve-93-2005-span2 {
+  color: #000000;
+  font-family: "Inter-Regular", sans-serif;
+}
+.tp-d-veloppeur-web-web-mobile-bac-2-en-cours-adrar-p-le-num-rique-lab-ge-31-juin-2025-f-vrier-2026-cqp-bureau-d-tudes-grande-cuisine-gc-solutions-lyon-69-2022-cqp-vendeur-conseil-chr-gc-solutions-nanterre-92-2017-cqp-agent-en-restauration-collective-afpa-stains-93-2007-baccalaur-at-stt-g-lyc-e-jacques-brel-la-courneuve-93-2005-span3 {
+  color: #8eab9b;
+  font-family: "Inter-Italic", sans-serif;
+  font-style: italic;
+}
+.container44 {
+  width: 72.03px;
+  height: 18.93px;
+  position: absolute;
+  left: 357.95px;
+  top: 654px;
+}
+.formations {
+  color: #8eab9b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  line-height: 22.5px;
+  font-weight: 400;
+  position: absolute;
+  left: 338.95px;
+  top: 702px;
+  width: 98px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 9px;
+  line-height: 13.5px;
+  font-weight: 400;
+  position: absolute;
+  left: 224.95px;
+  top: 431px;
+  width: 367px;
+  height: 269px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel-span {
+  color: #000000;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-weight: 600;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel-span2 {
+  color: #000000;
+  font-family: "Inter-Regular", sans-serif;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel-span3 {
+  color: #8eab9b;
+  font-family: "Inter-Italic", sans-serif;
+  font-style: italic;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel-span4 {
+  color: #000000;
+  list-style-type: disc;
+  padding-left: 1em;
+  font-family: "Inter-Light", sans-serif;
+  font-weight: 300;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel-span5 {
+  color: #000000;
+  font-family: "Inter-Light", sans-serif;
+  font-weight: 300;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel-span6 {
+  color: #000000;
+  list-style-type: disc;
+  padding-left: 1em;
+  font-family: "Inter-Regular", sans-serif;
+}
+.charg-d-affaires-solutions-quipements-professionnels-metro-france-toulouse-31-mai-2019-aujourd-hui-conseil-et-accompagnement-des-clients-professionnels-dans-le-choix-et-l-implantation-de-solutions-d-quipements-chr-gestion-de-projets-techniques-respect-des-d-lais-et-suivi-budg-taire-coordination-entre-fournisseurs-installateurs-et-clients-vendeur-conseil-technologies-de-bureau-metro-france-bobigny-93-septembre-2014-mai-2019-vente-de-solutions-bureautiques-et-accompagnement-clients-b-2-b-formation-des-clients-aux-produits-propos-s-agent-hospitalier-service-restauration-ap-hp-assistance-publique-h-pitaux-de-paris-juillet-2005-mai-2008-production-et-distribution-des-repas-patients-et-personnel-span7 {
+  color: #8eab9b;
+  font-family: "Inter-LightItalic", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+.line-2 {
+  background: #8fab9c;
+  margin-top: -1.5px;
+  border-style: solid;
+  border-color: #fbfbfb;
+  border-width: 1.5px 0 0 0;
+  width: 369px;
+  height: 0px;
+  position: absolute;
+  left: 208.95px;
+  top: 724px;
+}
+.exp-riences-professionnelles {
+  color: #8eab9b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  line-height: 27px;
+  font-weight: 400;
+  position: absolute;
+  left: 274.95px;
+  top: 413px;
+  width: 238px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.d-veloppeur-web-web-mobile-en-formation-la-recherche-d-un-stage-pour-la-p-riode-du-06-12-2025-au-08-02-2026 {
+  color: #000000;
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 12px;
+  line-height: 21px;
+  font-weight: 400;
+  position: absolute;
+  left: 252px;
+  top: 25px;
+  width: 312px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.d-veloppeur-web-web-mobile-en-formation-la-recherche-d-un-stage-pour-la-p-riode-du-06-12-2025-au-08-02-2026-span {
+  font-family: "Inter-Medium", sans-serif;
+  font-weight: 500;
+}
+.d-veloppeur-web-web-mobile-en-formation-la-recherche-d-un-stage-pour-la-p-riode-du-06-12-2025-au-08-02-2026-span2 {
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-weight: 800;
+}
+.line-72 {
+  margin-top: -1.5px;
+  border-style: solid;
+  border-color: #e2e6e6;
+  border-width: 1.5px 0 0 0;
+  width: 172px;
+  height: 0px;
+  position: absolute;
+  left: 5.88px;
+  top: 723.36px;
+}
